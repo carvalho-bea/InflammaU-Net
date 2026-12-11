@@ -1,0 +1,137 @@
+(.venv) PS C:\Users\Beatr\Documents\projeto_aprendizado_maquina\projeto_ESQ724> & 'c:\Users\Beatr\Documents\projeto_aprendizado_maquina\projeto_ESQ724\.venv\Scripts\python.exe' 'c:/Users/Beatr/Documents/projeto_aprendizado_maquina/projeto_ESQ724/inflamma_unet.py'
+[INFO] Using DirectML device: privateuseone:0
+[INFO] Total image-mask pairs found: 496
+
+--- Fold 1/5 640x640, batch=2, accum=4, base_ch=32, lr=5e-04 ---
+C:\Users\Beatr\Documents\projeto_aprendizado_maquina\projeto_ESQ724\.venv\Lib\site-packages\torch\autograd\graph.py:769: UserWarning: The operator 'aten::native_group_norm_backward' is not currently supported on the DML backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at C:\__w\1\s\pytorch-directml-plugin\torch_directml\csrc\dml\dml_cpu_fallback.cpp:17.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[Fold 1 | Epoch 01/21] Train Loss: 0.5565 | Val Loss: 0.4587 | Prec: 0.9225 | Rec: 0.9183 | Acc: 0.9864 | Dice: 0.9204 | IoU: 0.8525 | MSE: 141178382.4 | RMSE: 11881.9 | lr: 5.0e-04 | 207.2s *
+[Fold 1 | Epoch 02/21] Train Loss: 0.4147 | Val Loss: 0.3708 | Prec: 0.9156 | Rec: 0.9634 | Acc: 0.9892 | Dice: 0.9389 | IoU: 0.8848 | MSE: 40321048.2 | RMSE: 6349.9 | lr: 5.0e-04 | 209.9s *
+[Fold 1 | Epoch 03/21] Train Loss: 0.3276 | Val Loss: 0.2830 | Prec: 0.9652 | Rec: 0.9685 | Acc: 0.9943 | Dice: 0.9668 | IoU: 0.9358 | MSE: 15659674.7 | RMSE: 3957.2 | lr: 5.0e-04 | 210.7s *
+[Fold 1 | Epoch 04/21] Train Loss: 0.2496 | Val Loss: 0.2162 | Prec: 0.9586 | Rec: 0.9450 | Acc: 0.9918 | Dice: 0.9517 | IoU: 0.9079 | MSE: 48844296.5 | RMSE: 6988.9 | lr: 5.0e-04 | 210.6s
+[Fold 1 | Epoch 05/21] Train Loss: 0.1807 | Val Loss: 0.1879 | Prec: 0.9886 | Rec: 0.7725 | Acc: 0.9797 | Dice: 0.8673 | IoU: 0.7657 | MSE: 776040841.0 | RMSE: 27857.5 | lr: 5.0e-04 | 210.5s
+[Fold 1 | Epoch 06/21] Train Loss: 0.1350 | Val Loss: 0.1123 | Prec: 0.9703 | Rec: 0.9669 | Acc: 0.9946 | Dice: 0.9686 | IoU: 0.9391 | MSE: 36611118.9 | RMSE: 6050.7 | lr: 5.0e-04 | 210.4s *
+[Fold 1 | Epoch 07/21] Train Loss: 0.1019 | Val Loss: 0.0890 | Prec: 0.9676 | Rec: 0.9605 | Acc: 0.9938 | Dice: 0.9640 | IoU: 0.9306 | MSE: 56070989.0 | RMSE: 7488.1 | lr: 5.0e-04 | 211.7s
+[Fold 1 | Epoch 08/21] Train Loss: 0.0796 | Val Loss: 0.0773 | Prec: 0.9650 | Rec: 0.9698 | Acc: 0.9944 | Dice: 0.9674 | IoU: 0.9368 | MSE: 19692154.3 | RMSE: 4437.6 | lr: 5.0e-04 | 210.5s
+[Fold 1 | Epoch 09/21] Train Loss: 0.0675 | Val Loss: 0.1016 | Prec: 0.9935 | Rec: 0.8233 | Acc: 0.9844 | Dice: 0.9004 | IoU: 0.8188 | MSE: 259141870.0 | RMSE: 16097.9 | lr: 2.5e-04 | 210.6s
+[Fold 1 | Epoch 10/21] Train Loss: 0.0594 | Val Loss: 0.0517 | Prec: 0.9727 | Rec: 0.9813 | Acc: 0.9960 | Dice: 0.9770 | IoU: 0.9550 | MSE: 6498732.8 | RMSE: 2549.3 | lr: 2.5e-04 | 210.7s *
+[Fold 1 | Epoch 11/21] Train Loss: 0.0520 | Val Loss: 0.0481 | Prec: 0.9763 | Rec: 0.9803 | Acc: 0.9963 | Dice: 0.9783 | IoU: 0.9575 | MSE: 5534951.6 | RMSE: 2352.6 | lr: 2.5e-04 | 211.7s *
+[Fold 1 | Epoch 12/21] Train Loss: 0.0478 | Val Loss: 0.0469 | Prec: 0.9851 | Rec: 0.9707 | Acc: 0.9962 | Dice: 0.9778 | IoU: 0.9566 | MSE: 7217185.9 | RMSE: 2686.5 | lr: 2.5e-04 | 210.6s
+[Fold 1 | Epoch 13/21] Train Loss: 0.0439 | Val Loss: 0.0443 | Prec: 0.9747 | Rec: 0.9785 | Acc: 0.9960 | Dice: 0.9766 | IoU: 0.9543 | MSE: 7461439.1 | RMSE: 2731.6 | lr: 1.3e-04 | 218.6s
+[Fold 1 | Epoch 14/21] Train Loss: 0.0393 | Val Loss: 0.0402 | Prec: 0.9753 | Rec: 0.9828 | Acc: 0.9964 | Dice: 0.9791 | IoU: 0.9590 | MSE: 6203991.6 | RMSE: 2490.8 | lr: 1.3e-04 | 210.7s *
+[Fold 1 | Epoch 15/21] Train Loss: 0.0414 | Val Loss: 0.0427 | Prec: 0.9712 | Rec: 0.9661 | Acc: 0.9946 | Dice: 0.9687 | IoU: 0.9393 | MSE: 62165155.9 | RMSE: 7884.5 | lr: 1.3e-04 | 210.6s
+[Fold 1 | Epoch 16/21] Train Loss: 0.0369 | Val Loss: 0.0381 | Prec: 0.9780 | Rec: 0.9809 | Acc: 0.9965 | Dice: 0.9794 | IoU: 0.9597 | MSE: 6373908.0 | RMSE: 2524.7 | lr: 1.3e-04 | 210.7s *
+[Fold 1 | Epoch 17/21] Train Loss: 0.0365 | Val Loss: 0.0388 | Prec: 0.9843 | Rec: 0.9734 | Acc: 0.9964 | Dice: 0.9788 | IoU: 0.9585 | MSE: 6779993.9 | RMSE: 2603.8 | lr: 6.3e-05 | 210.5s
+[Fold 1 | Epoch 18/21] Train Loss: 0.0367 | Val Loss: 0.0363 | Prec: 0.9738 | Rec: 0.9845 | Acc: 0.9964 | Dice: 0.9791 | IoU: 0.9591 | MSE: 5677911.1 | RMSE: 2382.8 | lr: 6.3e-05 | 210.5s
+[Fold 1 | Epoch 19/21] Train Loss: 0.0344 | Val Loss: 0.0367 | Prec: 0.9751 | Rec: 0.9820 | Acc: 0.9963 | Dice: 0.9785 | IoU: 0.9579 | MSE: 6322668.8 | RMSE: 2514.5 | lr: 6.3e-05 | 221.6s
+[INFO] Fold 1 early stopping at epoch 19.
+[SUCCESS] Fold 1 best checkpoint -> Val Dice@0.50: 0.9794 | Best Val Thr: 0.45 (Dice: 0.9795)
+
+--- Fold 2/5 640x640, batch=2, accum=4, base_ch=32, lr=5e-04 ---
+[Fold 2 | Epoch 01/21] Train Loss: 0.5907 | Val Loss: 0.4943 | Prec: 0.7926 | Rec: 0.9287 | Acc: 0.9773 | Dice: 0.8553 | IoU: 0.7472 | MSE: 155038071.4 | RMSE: 12451.4 | lr: 5.0e-04 | 215.6s *
+[Fold 2 | Epoch 02/21] Train Loss: 0.4561 | Val Loss: 0.3993 | Prec: 0.9347 | Rec: 0.9883 | Acc: 0.9942 | Dice: 0.9608 | IoU: 0.9245 | MSE: 8191107.6 | RMSE: 2862.0 | lr: 5.0e-04 | 211.1s *
+[Fold 2 | Epoch 03/21] Train Loss: 0.3744 | Val Loss: 0.3305 | Prec: 0.9046 | Rec: 0.9947 | Acc: 0.9921 | Dice: 0.9475 | IoU: 0.9002 | MSE: 16777266.5 | RMSE: 4096.0 | lr: 5.0e-04 | 211.1s
+[Fold 2 | Epoch 04/21] Train Loss: 0.3002 | Val Loss: 0.2518 | Prec: 0.9510 | Rec: 0.9884 | Acc: 0.9955 | Dice: 0.9693 | IoU: 0.9405 | MSE: 5821143.4 | RMSE: 2412.7 | lr: 5.0e-04 | 210.9s *
+[Fold 2 | Epoch 05/21] Train Loss: 0.2333 | Val Loss: 0.1946 | Prec: 0.9279 | Rec: 0.9949 | Acc: 0.9941 | Dice: 0.9603 | IoU: 0.9236 | MSE: 10789787.5 | RMSE: 3284.8 | lr: 5.0e-04 | 210.8s
+[Fold 2 | Epoch 06/21] Train Loss: 0.1732 | Val Loss: 0.1397 | Prec: 0.9570 | Rec: 0.9920 | Acc: 0.9962 | Dice: 0.9742 | IoU: 0.9497 | MSE: 3664750.7 | RMSE: 1914.4 | lr: 5.0e-04 | 210.9s *
+[Fold 2 | Epoch 07/21] Train Loss: 0.1284 | Val Loss: 0.1048 | Prec: 0.9580 | Rec: 0.9936 | Acc: 0.9964 | Dice: 0.9755 | IoU: 0.9521 | MSE: 3776413.0 | RMSE: 1943.3 | lr: 5.0e-04 | 211.2s *
+[Fold 2 | Epoch 08/21] Train Loss: 0.0991 | Val Loss: 0.0836 | Prec: 0.9563 | Rec: 0.9915 | Acc: 0.9961 | Dice: 0.9736 | IoU: 0.9485 | MSE: 4257560.1 | RMSE: 2063.4 | lr: 5.0e-04 | 211.0s
+[Fold 2 | Epoch 09/21] Train Loss: 0.0821 | Val Loss: 0.0667 | Prec: 0.9589 | Rec: 0.9856 | Acc: 0.9959 | Dice: 0.9720 | IoU: 0.9456 | MSE: 13701556.3 | RMSE: 3701.6 | lr: 2.5e-04 | 210.7s
+[Fold 2 | Epoch 10/21] Train Loss: 0.0656 | Val Loss: 0.0585 | Prec: 0.9728 | Rec: 0.9878 | Acc: 0.9971 | Dice: 0.9803 | IoU: 0.9613 | MSE: 2993477.0 | RMSE: 1730.2 | lr: 2.5e-04 | 210.5s *
+[Fold 2 | Epoch 11/21] Train Loss: 0.0613 | Val Loss: 0.0547 | Prec: 0.9771 | Rec: 0.9847 | Acc: 0.9972 | Dice: 0.9809 | IoU: 0.9625 | MSE: 2999896.4 | RMSE: 1732.0 | lr: 2.5e-04 | 210.8s *
+[Fold 2 | Epoch 12/21] Train Loss: 0.0574 | Val Loss: 0.0498 | Prec: 0.9817 | Rec: 0.9839 | Acc: 0.9975 | Dice: 0.9828 | IoU: 0.9662 | MSE: 1774031.9 | RMSE: 1331.9 | lr: 2.5e-04 | 210.9s *
+[Fold 2 | Epoch 13/21] Train Loss: 0.0519 | Val Loss: 0.0452 | Prec: 0.9720 | Rec: 0.9912 | Acc: 0.9973 | Dice: 0.9815 | IoU: 0.9636 | MSE: 2138962.4 | RMSE: 1462.5 | lr: 2.5e-04 | 210.7s
+[Fold 2 | Epoch 14/21] Train Loss: 0.0487 | Val Loss: 0.0414 | Prec: 0.9744 | Rec: 0.9901 | Acc: 0.9974 | Dice: 0.9822 | IoU: 0.9650 | MSE: 2063935.3 | RMSE: 1436.6 | lr: 2.5e-04 | 210.9s
+[Fold 2 | Epoch 15/21] Train Loss: 0.0456 | Val Loss: 0.0423 | Prec: 0.9613 | Rec: 0.9924 | Acc: 0.9966 | Dice: 0.9766 | IoU: 0.9543 | MSE: 5267012.5 | RMSE: 2295.0 | lr: 1.3e-04 | 211.1s
+[Fold 2 | Epoch 16/21] Train Loss: 0.0424 | Val Loss: 0.0367 | Prec: 0.9794 | Rec: 0.9883 | Acc: 0.9977 | Dice: 0.9838 | IoU: 0.9682 | MSE: 1414406.0 | RMSE: 1189.3 | lr: 1.3e-04 | 211.0s *
+[Fold 2 | Epoch 17/21] Train Loss: 0.0408 | Val Loss: 0.0374 | Prec: 0.9786 | Rec: 0.9829 | Acc: 0.9972 | Dice: 0.9808 | IoU: 0.9623 | MSE: 4739824.4 | RMSE: 2177.1 | lr: 1.3e-04 | 211.1s
+[Fold 2 | Epoch 18/21] Train Loss: 0.0391 | Val Loss: 0.0348 | Prec: 0.9753 | Rec: 0.9885 | Acc: 0.9974 | Dice: 0.9819 | IoU: 0.9644 | MSE: 3408829.0 | RMSE: 1846.3 | lr: 6.3e-05 | 234.9s
+[Fold 2 | Epoch 19/21] Train Loss: 0.0386 | Val Loss: 0.0345 | Prec: 0.9725 | Rec: 0.9912 | Acc: 0.9973 | Dice: 0.9818 | IoU: 0.9642 | MSE: 2741891.3 | RMSE: 1655.9 | lr: 6.3e-05 | 210.9s
+[INFO] Fold 2 early stopping at epoch 19.
+[SUCCESS] Fold 2 best checkpoint -> Val Dice@0.50: 0.9838 | Best Val Thr: 0.60 (Dice: 0.9842)
+
+--- Fold 3/5 640x640, batch=2, accum=4, base_ch=32, lr=5e-04 ---
+[Fold 3 | Epoch 01/21] Train Loss: 0.5780 | Val Loss: 0.5091 | Prec: 0.8955 | Rec: 0.9483 | Acc: 0.9874 | Dice: 0.9211 | IoU: 0.8538 | MSE: 58759111.9 | RMSE: 7665.4 | lr: 5.0e-04 | 210.9s *
+[Fold 3 | Epoch 02/21] Train Loss: 0.4661 | Val Loss: 0.4215 | Prec: 0.9312 | Rec: 0.9698 | Acc: 0.9921 | Dice: 0.9501 | IoU: 0.9049 | MSE: 13366391.1 | RMSE: 3656.0 | lr: 5.0e-04 | 211.8s *
+[Fold 3 | Epoch 03/21] Train Loss: 0.3811 | Val Loss: 0.3358 | Prec: 0.9421 | Rec: 0.9832 | Acc: 0.9940 | Dice: 0.9622 | IoU: 0.9272 | MSE: 6247070.9 | RMSE: 2499.4 | lr: 5.0e-04 | 210.9s *
+[Fold 3 | Epoch 04/21] Train Loss: 0.2952 | Val Loss: 0.2544 | Prec: 0.9587 | Rec: 0.9792 | Acc: 0.9951 | Dice: 0.9688 | IoU: 0.9395 | MSE: 5193477.6 | RMSE: 2278.9 | lr: 5.0e-04 | 210.9s *
+[Fold 3 | Epoch 05/21] Train Loss: 0.2154 | Val Loss: 0.1945 | Prec: 0.9626 | Rec: 0.9398 | Acc: 0.9925 | Dice: 0.9511 | IoU: 0.9067 | MSE: 158326436.2 | RMSE: 12582.8 | lr: 5.0e-04 | 210.8s
+[Fold 3 | Epoch 06/21] Train Loss: 0.1653 | Val Loss: 0.1380 | Prec: 0.9803 | Rec: 0.9618 | Acc: 0.9955 | Dice: 0.9709 | IoU: 0.9435 | MSE: 7355225.2 | RMSE: 2712.1 | lr: 5.0e-04 | 230.0s *
+[Fold 3 | Epoch 07/21] Train Loss: 0.1202 | Val Loss: 0.1030 | Prec: 0.9761 | Rec: 0.9702 | Acc: 0.9958 | Dice: 0.9731 | IoU: 0.9476 | MSE: 5067193.5 | RMSE: 2251.0 | lr: 5.0e-04 | 211.0s *
+[Fold 3 | Epoch 08/21] Train Loss: 0.0866 | Val Loss: 0.0792 | Prec: 0.9531 | Rec: 0.9888 | Acc: 0.9954 | Dice: 0.9706 | IoU: 0.9429 | MSE: 9473326.9 | RMSE: 3077.9 | lr: 5.0e-04 | 210.9s
+[Fold 3 | Epoch 09/21] Train Loss: 0.0759 | Val Loss: 0.0699 | Prec: 0.9794 | Rec: 0.9633 | Acc: 0.9956 | Dice: 0.9713 | IoU: 0.9441 | MSE: 8756677.8 | RMSE: 2959.2 | lr: 5.0e-04 | 210.8s
+[Fold 3 | Epoch 10/21] Train Loss: 0.0612 | Val Loss: 0.0614 | Prec: 0.9614 | Rec: 0.9812 | Acc: 0.9955 | Dice: 0.9712 | IoU: 0.9440 | MSE: 4752201.1 | RMSE: 2180.0 | lr: 2.5e-04 | 211.0s
+[Fold 3 | Epoch 11/21] Train Loss: 0.0526 | Val Loss: 0.0534 | Prec: 0.9722 | Rec: 0.9769 | Acc: 0.9960 | Dice: 0.9745 | IoU: 0.9503 | MSE: 5193993.0 | RMSE: 2279.0 | lr: 2.5e-04 | 214.7s *
+[Fold 3 | Epoch 12/21] Train Loss: 0.0476 | Val Loss: 0.0486 | Prec: 0.9808 | Rec: 0.9726 | Acc: 0.9964 | Dice: 0.9767 | IoU: 0.9544 | MSE: 4097200.3 | RMSE: 2024.2 | lr: 2.5e-04 | 210.9s *
+[Fold 3 | Epoch 13/21] Train Loss: 0.0445 | Val Loss: 0.0481 | Prec: 0.9538 | Rec: 0.9875 | Acc: 0.9953 | Dice: 0.9704 | IoU: 0.9424 | MSE: 12213257.7 | RMSE: 3494.7 | lr: 2.5e-04 | 211.2s
+[Fold 3 | Epoch 14/21] Train Loss: 0.0424 | Val Loss: 0.0437 | Prec: 0.9824 | Rec: 0.9727 | Acc: 0.9965 | Dice: 0.9775 | IoU: 0.9560 | MSE: 4102885.4 | RMSE: 2025.6 | lr: 2.5e-04 | 211.0s *
+[Fold 3 | Epoch 15/21] Train Loss: 0.0386 | Val Loss: 0.0410 | Prec: 0.9745 | Rec: 0.9797 | Acc: 0.9964 | Dice: 0.9771 | IoU: 0.9552 | MSE: 3883969.9 | RMSE: 1970.8 | lr: 1.3e-04 | 210.7s
+[Fold 3 | Epoch 16/21] Train Loss: 0.0375 | Val Loss: 0.0400 | Prec: 0.9795 | Rec: 0.9761 | Acc: 0.9966 | Dice: 0.9778 | IoU: 0.9565 | MSE: 3784813.5 | RMSE: 1945.5 | lr: 1.3e-04 | 210.8s *
+[Fold 3 | Epoch 17/21] Train Loss: 0.0353 | Val Loss: 0.0387 | Prec: 0.9741 | Rec: 0.9811 | Acc: 0.9965 | Dice: 0.9776 | IoU: 0.9561 | MSE: 4146163.3 | RMSE: 2036.2 | lr: 1.3e-04 | 211.0s
+[Fold 3 | Epoch 18/21] Train Loss: 0.0341 | Val Loss: 0.0384 | Prec: 0.9761 | Rec: 0.9781 | Acc: 0.9964 | Dice: 0.9771 | IoU: 0.9552 | MSE: 3957966.3 | RMSE: 1989.5 | lr: 6.3e-05 | 212.0s
+[Fold 3 | Epoch 19/21] Train Loss: 0.0333 | Val Loss: 0.0374 | Prec: 0.9732 | Rec: 0.9820 | Acc: 0.9965 | Dice: 0.9776 | IoU: 0.9561 | MSE: 3904889.9 | RMSE: 1976.1 | lr: 6.3e-05 | 212.5s
+[INFO] Fold 3 early stopping at epoch 19.
+[SUCCESS] Fold 3 best checkpoint -> Val Dice@0.50: 0.9778 | Best Val Thr: 0.45 (Dice: 0.9779)
+
+--- Fold 4/5 640x640, batch=2, accum=4, base_ch=32, lr=5e-04 ---
+[Fold 4 | Epoch 01/21] Train Loss: 0.5421 | Val Loss: 0.4644 | Prec: 0.8323 | Rec: 0.8343 | Acc: 0.9751 | Dice: 0.8333 | IoU: 0.7143 | MSE: 315666331.9 | RMSE: 17767.0 | lr: 5.0e-04 | 212.0s *
+[Fold 4 | Epoch 02/21] Train Loss: 0.4214 | Val Loss: 0.3748 | Prec: 0.9180 | Rec: 0.9048 | Acc: 0.9869 | Dice: 0.9113 | IoU: 0.8371 | MSE: 100403966.1 | RMSE: 10020.2 | lr: 5.0e-04 | 211.7s *
+[Fold 4 | Epoch 03/21] Train Loss: 0.3290 | Val Loss: 0.3244 | Prec: 0.9882 | Rec: 0.8416 | Acc: 0.9874 | Dice: 0.9091 | IoU: 0.8333 | MSE: 102676196.9 | RMSE: 10132.9 | lr: 5.0e-04 | 211.1s
+[Fold 4 | Epoch 04/21] Train Loss: 0.2581 | Val Loss: 0.2230 | Prec: 0.9522 | Rec: 0.9342 | Acc: 0.9916 | Dice: 0.9431 | IoU: 0.8924 | MSE: 37092797.3 | RMSE: 6090.4 | lr: 5.0e-04 | 210.9s *
+[Fold 4 | Epoch 05/21] Train Loss: 0.1935 | Val Loss: 0.1626 | Prec: 0.9653 | Rec: 0.9580 | Acc: 0.9943 | Dice: 0.9617 | IoU: 0.9262 | MSE: 11852119.4 | RMSE: 3442.7 | lr: 5.0e-04 | 211.0s *
+[Fold 4 | Epoch 06/21] Train Loss: 0.1379 | Val Loss: 0.1879 | Prec: 0.9929 | Rec: 0.7184 | Acc: 0.9786 | Dice: 0.8336 | IoU: 0.7147 | MSE: 639982865.3 | RMSE: 25297.9 | lr: 5.0e-04 | 210.9s
+[Fold 4 | Epoch 07/21] Train Loss: 0.1256 | Val Loss: 0.0971 | Prec: 0.9834 | Rec: 0.9619 | Acc: 0.9959 | Dice: 0.9725 | IoU: 0.9465 | MSE: 5185010.8 | RMSE: 2277.1 | lr: 5.0e-04 | 211.0s *
+[Fold 4 | Epoch 08/21] Train Loss: 0.0936 | Val Loss: 0.0817 | Prec: 0.9751 | Rec: 0.9701 | Acc: 0.9959 | Dice: 0.9726 | IoU: 0.9466 | MSE: 5028166.2 | RMSE: 2242.4 | lr: 5.0e-04 | 210.9s *
+[Fold 4 | Epoch 09/21] Train Loss: 0.0708 | Val Loss: 0.0667 | Prec: 0.9772 | Rec: 0.9732 | Acc: 0.9963 | Dice: 0.9752 | IoU: 0.9516 | MSE: 5375920.0 | RMSE: 2318.6 | lr: 5.0e-04 | 212.5s *
+[Fold 4 | Epoch 10/21] Train Loss: 0.0629 | Val Loss: 0.0579 | Prec: 0.9673 | Rec: 0.9791 | Acc: 0.9960 | Dice: 0.9732 | IoU: 0.9477 | MSE: 4415808.4 | RMSE: 2101.4 | lr: 5.0e-04 | 212.2s
+[Fold 4 | Epoch 11/21] Train Loss: 0.0517 | Val Loss: 0.0496 | Prec: 0.9797 | Rec: 0.9754 | Acc: 0.9967 | Dice: 0.9776 | IoU: 0.9561 | MSE: 3428634.8 | RMSE: 1851.7 | lr: 5.0e-04 | 211.3s *
+[Fold 4 | Epoch 12/21] Train Loss: 0.0437 | Val Loss: 0.0416 | Prec: 0.9824 | Rec: 0.9778 | Acc: 0.9970 | Dice: 0.9801 | IoU: 0.9609 | MSE: 1965758.3 | RMSE: 1402.1 | lr: 5.0e-04 | 211.5s *
+[Fold 4 | Epoch 13/21] Train Loss: 0.0393 | Val Loss: 0.0436 | Prec: 0.9783 | Rec: 0.9769 | Acc: 0.9967 | Dice: 0.9776 | IoU: 0.9561 | MSE: 3863398.9 | RMSE: 1965.6 | lr: 5.0e-04 | 212.4s
+[Fold 4 | Epoch 14/21] Train Loss: 0.0359 | Val Loss: 0.0360 | Prec: 0.9837 | Rec: 0.9760 | Acc: 0.9970 | Dice: 0.9798 | IoU: 0.9604 | MSE: 2186321.7 | RMSE: 1478.6 | lr: 5.0e-04 | 210.8s
+[Fold 4 | Epoch 15/21] Train Loss: 0.0337 | Val Loss: 0.0330 | Prec: 0.9785 | Rec: 0.9816 | Acc: 0.9970 | Dice: 0.9801 | IoU: 0.9609 | MSE: 1868750.7 | RMSE: 1367.0 | lr: 2.5e-04 | 212.1s
+[Fold 4 | Epoch 16/21] Train Loss: 0.0315 | Val Loss: 0.0330 | Prec: 0.9742 | Rec: 0.9852 | Acc: 0.9969 | Dice: 0.9797 | IoU: 0.9601 | MSE: 1924807.0 | RMSE: 1387.4 | lr: 2.5e-04 | 228.2s
+[INFO] Fold 4 early stopping at epoch 16.
+[SUCCESS] Fold 4 best checkpoint -> Val Dice@0.50: 0.9801 | Best Val Thr: 0.50 (Dice: 0.9801)
+
+--- Fold 5/5 640x640, batch=2, accum=4, base_ch=32, lr=5e-04 ---
+[Fold 5 | Epoch 01/21] Train Loss: 0.5062 | Val Loss: 0.4201 | Prec: 0.8954 | Rec: 0.9601 | Acc: 0.9884 | Dice: 0.9266 | IoU: 0.8632 | MSE: 46068084.4 | RMSE: 6787.3 | lr: 5.0e-04 | 211.2s *
+[Fold 5 | Epoch 02/21] Train Loss: 0.3690 | Val Loss: 0.3197 | Prec: 0.9446 | Rec: 0.9812 | Acc: 0.9942 | Dice: 0.9625 | IoU: 0.9278 | MSE: 32447410.3 | RMSE: 5696.3 | lr: 5.0e-04 | 210.6s *
+[Fold 5 | Epoch 03/21] Train Loss: 0.2827 | Val Loss: 0.2408 | Prec: 0.9678 | Rec: 0.9699 | Acc: 0.9953 | Dice: 0.9688 | IoU: 0.9396 | MSE: 7035502.0 | RMSE: 2652.5 | lr: 5.0e-04 | 210.5s *
+[Fold 5 | Epoch 04/21] Train Loss: 0.2121 | Val Loss: 0.1742 | Prec: 0.9829 | Rec: 0.9683 | Acc: 0.9963 | Dice: 0.9756 | IoU: 0.9523 | MSE: 5385127.6 | RMSE: 2320.6 | lr: 5.0e-04 | 210.4s *
+[Fold 5 | Epoch 05/21] Train Loss: 0.1465 | Val Loss: 0.1397 | Prec: 0.8967 | Rec: 0.9958 | Acc: 0.9910 | Dice: 0.9436 | IoU: 0.8933 | MSE: 132434440.0 | RMSE: 11508.0 | lr: 5.0e-04 | 210.7s
+[Fold 5 | Epoch 06/21] Train Loss: 0.1066 | Val Loss: 0.0951 | Prec: 0.9548 | Rec: 0.9712 | Acc: 0.9943 | Dice: 0.9629 | IoU: 0.9285 | MSE: 22612725.7 | RMSE: 4755.3 | lr: 5.0e-04 | 210.6s
+[Fold 5 | Epoch 07/21] Train Loss: 0.0822 | Val Loss: 0.0996 | Prec: 0.8964 | Rec: 0.9965 | Acc: 0.9910 | Dice: 0.9438 | IoU: 0.8935 | MSE: 101315281.9 | RMSE: 10065.5 | lr: 2.5e-04 | 210.6s
+[Fold 5 | Epoch 08/21] Train Loss: 0.0678 | Val Loss: 0.0623 | Prec: 0.9817 | Rec: 0.9787 | Acc: 0.9970 | Dice: 0.9802 | IoU: 0.9611 | MSE: 4189490.6 | RMSE: 2046.8 | lr: 2.5e-04 | 210.7s *
+[Fold 5 | Epoch 09/21] Train Loss: 0.0611 | Val Loss: 0.0642 | Prec: 0.9444 | Rec: 0.9889 | Acc: 0.9947 | Dice: 0.9662 | IoU: 0.9345 | MSE: 79672639.5 | RMSE: 8926.0 | lr: 2.5e-04 | 210.8s
+[Fold 5 | Epoch 10/21] Train Loss: 0.0545 | Val Loss: 0.0525 | Prec: 0.9590 | Rec: 0.9898 | Acc: 0.9960 | Dice: 0.9742 | IoU: 0.9496 | MSE: 14086927.1 | RMSE: 3753.3 | lr: 2.5e-04 | 209.0s
+[Fold 5 | Epoch 11/21] Train Loss: 0.0500 | Val Loss: 0.0474 | Prec: 0.9832 | Rec: 0.9755 | Acc: 0.9969 | Dice: 0.9794 | IoU: 0.9596 | MSE: 5828320.1 | RMSE: 2414.2 | lr: 1.3e-04 | 209.1s
+[Fold 5 | Epoch 12/21] Train Loss: 0.0459 | Val Loss: 0.0447 | Prec: 0.9701 | Rec: 0.9885 | Acc: 0.9968 | Dice: 0.9792 | IoU: 0.9592 | MSE: 6787348.1 | RMSE: 2605.3 | lr: 1.3e-04 | 209.1s
+[INFO] Fold 5 early stopping at epoch 12.
+[SUCCESS] Fold 5 best checkpoint -> Val Dice@0.50: 0.9802 | Best Val Thr: 0.55 (Dice: 0.9802)
+
+[INFO] Best folds summary -> Dice: 0.9804 ± 0.0021 | IoU: 0.9613 ± 0.0038
+[SUCCESS] Model checkpoints saved in: C:\Users\Beatr\Documents\projeto_aprendizado_maquina\projeto_ESQ724\checkpoints_unet
+[SUCCESS] Validation metrics saved to: C:\Users\Beatr\Documents\projeto_aprendizado_maquina\projeto_ESQ724\metrics_5fold_val_full_sz640.csv
+
+
+
+[BEST]
+[Fold 1 | Epoch 16/21] Train Loss: 0.0369 | Val Loss: 0.0381 | Prec: 0.9780 | Rec: 0.9809 | Acc: 0.9965 | Dice: 0.9794 | IoU: 0.9597 | MSE: 6373908.0 | RMSE: 2524.7 | lr: 1.3e-04 | 210.7s *
+[SUCCESS] Fold 1 best checkpoint -> Val Dice@0.50: 0.9794 | Best Val Thr: 0.45 (Dice: 0.9795)
+
+
+[Fold 2 | Epoch 16/21] Train Loss: 0.0424 | Val Loss: 0.0367 | Prec: 0.9794 | Rec: 0.9883 | Acc: 0.9977 | Dice: 0.9838 | IoU: 0.9682 | MSE: 1414406.0 | RMSE: 1189.3 | lr: 1.3e-04 | 211.0s *
+[SUCCESS] Fold 2 best checkpoint -> Val Dice@0.50: 0.9838 | Best Val Thr: 0.60 (Dice: 0.9842)
+
+
+[Fold 3 | Epoch 16/21] Train Loss: 0.0375 | Val Loss: 0.0400 | Prec: 0.9795 | Rec: 0.9761 | Acc: 0.9966 | Dice: 0.9778 | IoU: 0.9565 | MSE: 3784813.5 | RMSE: 1945.5 | lr: 1.3e-04 | 210.8s *
+[SUCCESS] Fold 3 best checkpoint -> Val Dice@0.50: 0.9778 | Best Val Thr: 0.45 (Dice: 0.9779)
+
+
+[Fold 4 | Epoch 12/21] Train Loss: 0.0437 | Val Loss: 0.0416 | Prec: 0.9824 | Rec: 0.9778 | Acc: 0.9970 | Dice: 0.9801 | IoU: 0.9609 | MSE: 1965758.3 | RMSE: 1402.1 | lr: 5.0e-04 | 211.5s *
+[SUCCESS] Fold 4 best checkpoint -> Val Dice@0.50: 0.9801 | Best Val Thr: 0.50 (Dice: 0.9801)
+
+
+[Fold 5 | Epoch 08/21] Train Loss: 0.0678 | Val Loss: 0.0623 | Prec: 0.9817 | Rec: 0.9787 | Acc: 0.9970 | Dice: 0.9802 | IoU: 0.9611 | MSE: 4189490.6 | RMSE: 2046.8 | lr: 2.5e-04 | 210.7s *
+[SUCCESS] Fold 5 best checkpoint -> Val Dice@0.50: 0.9802 | Best Val Thr: 0.55 (Dice: 0.9802)
+

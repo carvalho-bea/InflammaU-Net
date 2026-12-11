@@ -1,7 +1,7 @@
 .venv/
-dados/gabarito
-dados/imagens_teste
-dados/originais
+dados/gabarito/
+dados/imagens_teste/
+dados/originais/
 teste/
 checkpoints_unet/
 export/

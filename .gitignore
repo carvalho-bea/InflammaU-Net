@@ -1,0 +1,4 @@
+.venv/
+dados/
+teste/
+checkpoints_unet/

@@ -11,7 +11,7 @@
 [![ONNX](https://img.shields.io/badge/Export-ONNX%20%2B%20JSON-005CED.svg)](https://onnx.ai/)
 [![CarcinoMeter](https://img.shields.io/badge/Plugin%20for-CarcinoMeter%20v1.5%2B-8B0000.svg)](https://github.com/InflammaHUB/CarcinoMeter)
 
-**[🇧🇷 Versão em Português](#-português)** | **[🇺🇸 English Version](#-english)**
+**[🇧🇷 Versão em Português](#portugues)** | **[🇺🇸 English Version](#english)**
 
 <br>
 
@@ -26,6 +26,8 @@ Este repositório reúne o código, os modelos exportados e os resultados de val
 This repository contains the code, exported models, validation data and experimental results developed as the final project for **ESQ724 - Fundamentals of Machine Learning** at the Federal University of Rio de Janeiro (UFRJ).
 
 ---
+
+<a id="portugues"></a>
 
 # Português
 
@@ -175,6 +177,8 @@ Os scripts de comparação utilizam caminhos fornecidos pelo usuário no termina
 Ferramentas de inteligência artificial generativa foram utilizadas como apoio técnico na implementação de scripts auxiliares e na resolução de erros. A autora revisou e validou o método, os experimentos e a documentação publicada.
 
 ---
+
+<a id="english"></a>
 
 # English
 
